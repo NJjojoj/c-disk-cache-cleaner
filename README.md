@@ -25,3 +25,9 @@ csc /target:winexe /win32icon:app.ico /win32manifest:app.manifest ^
 ```
 
 源码必须保持单组 UTF-8 BOM。
+
+## 使用说明
+
+编译后运行生成的 exe：先勾选分组、点扫描看体积，再确认清理；不确定的项目保持默认不勾。命令行可用 `--scan` 只扫描、`--clean` 执行清理。
+
+> 注：当前仓库只包含 `app.manifest` 与说明文档，源码 `CleanCache.cs` 和图标 `app.ico` 未随仓库发布，补齐后才能按上文命令编译。
